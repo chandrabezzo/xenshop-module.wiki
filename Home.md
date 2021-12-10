@@ -22,3 +22,23 @@ This application implemented using [Trunk Based Development](https://trunkbasedd
 
 ## Architechture
 This project implemented with [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html), further [developed](https://github.com/ResoCoder/flutter-tdd-clean-architecture-course) from the [Reso Coder TDD example](https://resocoder.com/flutter-clean-architecture-tdd). Click [here](https://github.com/chandrabezzo/xenshop/wiki/Clean-Architecture) to learn more about this project architecture.
+
+# Running
+If you want to running this project without IDE that support flutter and dart plugin. You need access example folder via terminal before you want to run this project. You can run this project using command
+```
+flutter run $args
+```
+
+### Mobile
+```
+flutter run
+```
+or release stage
+```
+flutter run --release
+```
+
+### Web
+```
+flutter run -d chrome
+```
