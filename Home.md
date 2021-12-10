@@ -6,6 +6,11 @@ This repository contains all module that needed by xenshop application. All modu
 - Customers should be able to remove the products listed on the shopping [cart](https://github.com/chandrabezzo/xenshop-module/tree/main/xenshop_cart)
 - Customers should be able to checkout shopping cart and continue their transaction to payment page
 
+## Project Structure
+- [Core](https://github.com/chandrabezzo/xenshop-module/wiki/Core-Module-Structure)
+- [Product](https://github.com/chandrabezzo/xenshop-module/wiki/Product-Module-Structure)
+- [Cart](https://github.com/chandrabezzo/xenshop-module/wiki/Cart-Module-Structure)
+
 ## Requirements
 - Flutter SDK 2.5.3
 - Android with Minimum SDK Version 16
